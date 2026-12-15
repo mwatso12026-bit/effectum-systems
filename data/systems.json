@@ -1,0 +1,36 @@
+{
+  "systems": [
+    {
+      "id": "effectum",
+      "name": "Effectum",
+      "mark": "/brand/effectum.png",
+      "role": "Public MIT harness",
+      "href": "https://github.com/mwatso12026-bit/Effectum",
+      "note": "Source you can read. This desk runs it."
+    },
+    {
+      "id": "effectum-pro",
+      "name": "Effectum Pro",
+      "mark": "/brand/effectum-pro.png",
+      "role": "Local proof runtime",
+      "href": "https://effectum-pro.com",
+      "note": "Sold and run on the customer's machine. Source stays private."
+    },
+    {
+      "id": "ttm",
+      "name": "Token Time Machine",
+      "mark": "/brand/ttm.png",
+      "role": "Local disk brain",
+      "href": "https://tokentimemachine.com",
+      "note": "Team memory for coding agents. Source stays private."
+    },
+    {
+      "id": "commercial",
+      "name": "Effectum Commercial",
+      "mark": "",
+      "role": "Hosted line, local scaffold",
+      "href": "https://effectum-pro.com",
+      "note": "Not a deployed service yet."
+    }
+  ]
+}

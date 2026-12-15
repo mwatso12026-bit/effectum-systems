@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "effectum-check",
+      "name": "effectum-check",
+      "lane": "CI gate",
+      "summary": "Pull-request check that posts a pass/fail Claim Receipt.",
+      "state": "not started"
+    },
+    {
+      "id": "ide-sidecar",
+      "name": "IDE sidecar",
+      "lane": "Token Time Machine",
+      "summary": "Sidebar for cache hits, savings, and effect replay.",
+      "state": "not started"
+    },
+    {
+      "id": "otel",
+      "name": "OpenTelemetry exporter",
+      "lane": "Proof",
+      "summary": "Merkle-hashed effect spans for an existing dashboard.",
+      "state": "not started"
+    },
+    {
+      "id": "mcp-proxy",
+      "name": "MCP guardrail proxy",
+      "lane": "MCP",
+      "summary": "Wrap one third-party MCP server in the sealed algebra.",
+      "state": "not started"
+    },
+    {
+      "id": "audit-packet",
+      "name": "Workspace audit packet",
+      "lane": "Compliance",
+      "summary": "Export a Claim Register into a sheet or document.",
+      "state": "not started"
+    },
+    {
+      "id": "gitlab-project",
+      "name": "GitLab project",
+      "lane": "GitLab",
+      "summary": "Create the GitLab project from this public repo. No project exists yet.",
+      "state": "not started"
+    }
+  ]
+}
