@@ -30,9 +30,13 @@ npm run check
 
 The check runs one mock receipt through the sealed effect algebra. It does not call a model provider.
 
+## Claim Receipt
+
+[CLAIM.md](CLAIM.md) is the public statement of what a desk receipt asserts and what it does not. The same text is on the desk at `/claim`. `effectum-check` is not built yet.
+
 ## GitLab
 
-No GitLab project exists yet. When one is created in `mwatso12026-bit-group`, `.gitlab-ci.yml` runs `npm run check` on Node 22. The pipeline tests. It does not deploy and it does not run agents.
+The private GitLab project is [mwatso12026-bit-group/effectum-systems](https://gitlab.com/mwatso12026-bit-group/effectum-systems). `.gitlab-ci.yml` runs `npm run check` on Node 22. The pipeline tests. It does not deploy and it does not run agents. GitHub remains the public desk.
 
 ## License
 

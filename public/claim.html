@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Claim Receipt · effectum-systems</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="top">
+    <a href="/"><img src="/brand/effectum-systems.png" alt="effectum-systems" class="mark" /></a>
+    <div>
+      <p class="kicker">effectum-systems</p>
+      <h1>Claim Receipt</h1>
+    </div>
+  </header>
+  <main class="claim">
+    <p>A Claim Receipt is a record of one named check. It says which program ran, which interpreter ran it, and whether that check's own assertions held.</p>
+    <p>It is evidence of that check. It is not a review of a private repository.</p>
+
+    <h2>What a Claim Receipt asserts</h2>
+    <p>The public desk check (<code>npm run check</code> and <code>POST /api/receipt</code> with the mock interpreter) asserts all of the following:</p>
+    <ul>
+      <li>The desk company name is <code>effectum-systems</code>.</li>
+      <li>The desk lists the public systems.</li>
+      <li>One sealed effect program from <code>@effectumcore/effectum</code> finished under the mock interpreter (<code>gen</code>, <code>run</code>, <code>compose</code>, <code>mockLLM</code>, <code>interpretLog</code>, <code>Get</code>, <code>Put</code>).</li>
+      <li>The receipt includes the effect log from that run and the mock answer.</li>
+      <li>That mock run did not call a model provider.</li>
+    </ul>
+    <p>On the MIT harness, a fixture command asserts only what that command prints for the fixture file you gave it. The OxDeAI verifier can assert signature, time, binding, and Merkle chain head on a fixture. <code>effectum-audit-lite</code> can assert Merkle integrity of the fixture entries it was given. Those commands do not read a customer's job logs.</p>
+
+    <h2>What a Claim Receipt does not assert</h2>
+    <ul>
+      <li>It does not assert that Effectum Pro, Effectum Commercial, or Token Time Machine source was reviewed.</li>
+      <li>It does not assert that a customer's real agent log is intact. Merkle integrity and spot replay on those logs are Effectum Pro.</li>
+      <li>It does not assert that a model answer is true.</li>
+      <li>It does not assert that a deploy happened, a payment cleared, or a person approved a merge.</li>
+      <li>It does not assert that this page, a status board, or a README replaces reading the repository the receipt names.</li>
+      <li>A mock receipt does not assert a cryptographic audit of live traffic.</li>
+    </ul>
+
+    <h2>How to read one</h2>
+    <p>Pass means the named check finished and its assertions held. Fail means that check did not. The receipt names the check. A pass of the desk mock is not a pass of a Pro audit.</p>
+    <p><code>effectum-check</code>, the pull-request gate that posts this receipt on a pull request, is not built yet. When it exists, the receipt will name the command it ran.</p>
+    <p><a href="/">Back to the desk</a></p>
+  </main>
+</body>
+</html>

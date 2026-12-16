@@ -51,6 +51,9 @@ function publicPath(urlPath) {
     case "/":
     case "/index.html":
       return join(publicDir, "index.html");
+    case "/claim":
+    case "/claim.html":
+      return join(publicDir, "claim.html");
     case "/styles.css":
       return join(publicDir, "styles.css");
     case "/app.js":

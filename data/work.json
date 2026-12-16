@@ -4,8 +4,8 @@
       "id": "effectum-check",
       "name": "effectum-check",
       "lane": "CI gate",
-      "summary": "Pull-request check that posts a pass/fail Claim Receipt.",
-      "state": "not started"
+      "summary": "Claim language is public. The pull-request check that posts it is not built yet.",
+      "state": "claim language written"
     },
     {
       "id": "ide-sidecar",
@@ -39,8 +39,8 @@
       "id": "gitlab-project",
       "name": "GitLab project",
       "lane": "GitLab",
-      "summary": "Create the GitLab project from this public repo. No project exists yet.",
-      "state": "not started"
+      "summary": "Private GitLab project imported from this repo. Node 22 check passed.",
+      "state": "done"
     }
   ]
 }
