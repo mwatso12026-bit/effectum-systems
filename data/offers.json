@@ -1,0 +1,52 @@
+{
+  "offers": [
+    {
+      "id": "harness",
+      "name": "Effectum harness",
+      "for": "Anyone building an agent",
+      "summary": "Install the public MIT package and run effects as data.",
+      "action": "Install",
+      "href": "https://www.npmjs.com/package/@effectumcore/effectum"
+    },
+    {
+      "id": "pro",
+      "name": "Effectum Pro",
+      "for": "A team that needs local proof",
+      "summary": "Merkle audit, spot checks, and a scheduler on your machine.",
+      "action": "Buy",
+      "href": "https://effectum-pro.com"
+    },
+    {
+      "id": "ttm",
+      "name": "Token Time Machine",
+      "for": "A team that wants a disk brain",
+      "summary": "Keep project memory on a token. Cloud stays opt-in.",
+      "action": "Open",
+      "href": "https://tokentimemachine.com"
+    },
+    {
+      "id": "audit",
+      "name": "Audit",
+      "for": "A buyer who must see a Claim Receipt",
+      "summary": "effectum-systems reviews one system and writes what is proven.",
+      "action": "Write",
+      "href": "mailto:sale@effectum-pro.com?subject=Audit"
+    },
+    {
+      "id": "verify",
+      "name": "Team verification",
+      "for": "A team already using MCP",
+      "summary": "Set up a guardrail around one server the team already connected.",
+      "action": "Write",
+      "href": "mailto:sale@effectum-pro.com?subject=Team%20verification"
+    },
+    {
+      "id": "commercial",
+      "name": "Effectum Commercial",
+      "for": "A hosted or on-prem conversation",
+      "summary": "Not a deployed service yet. Talk to effectum-systems before treating it as one.",
+      "action": "Write",
+      "href": "mailto:sale@effectum-pro.com?subject=Commercial"
+    }
+  ]
+}

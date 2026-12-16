@@ -8,11 +8,12 @@
 </head>
 <body>
   <header class="top">
-    <img src="/brand/effectum.png" alt="Effectum" class="mark" />
+    <img src="/brand/effectum-systems.png" alt="effectum-systems" class="mark" />
     <div>
       <p class="kicker">effectum-systems</p>
       <h1>Company desk</h1>
     </div>
+    <button id="sidecar-toggle" type="button" aria-expanded="false" aria-controls="sidecar">Sidecar</button>
   </header>
   <img class="map" src="/brand/systems-map.png" alt="effectum-systems map: Effectum, Effectum Pro, Token Time Machine, Commercial, GitHub, Linux, and MCP" />
   <main>
@@ -35,6 +36,20 @@
       <pre id="receipt">No receipt yet.</pre>
     </section>
   </main>
+  <aside id="sidecar" class="sidecar" hidden>
+    <div class="sidecar-head">
+      <h2>Sidecar</h2>
+      <button id="sidecar-close" type="button">Close</button>
+    </div>
+    <section>
+      <h2>Offers</h2>
+      <div id="offers"></div>
+    </section>
+    <section id="bench-mount">
+      <h2>Bench</h2>
+      <p id="bench-note">Team login opens the bench. Guests keep the offers.</p>
+    </section>
+  </aside>
   <script type="module" src="/app.js"></script>
 </body>
 </html>

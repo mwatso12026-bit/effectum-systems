@@ -22,6 +22,8 @@ npm start
 
 Open http://127.0.0.1:4317
 
+Anyone can read the offers. Team login is required for the code bench. The first local owner password is written to `data/LOCAL-LOGIN.txt` and is not committed. Cloudflare models `@cf/deepseek-ai/deepseek-v4.1-flash-1214` and `@cf/cloudflare/clef-2` are selectable. They run only when `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` are set in the server environment.
+
 ```bash
 npm run check
 ```

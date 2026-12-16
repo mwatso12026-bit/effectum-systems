@@ -5,3 +5,6 @@ npm-debug.log*
 .env.*
 *.bak
 .cursor/
+data/accounts.json
+data/session-secret
+data/LOCAL-LOGIN.txt
