@@ -4,6 +4,7 @@ import { extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadDesk, runReceipt } from "./src/receipt.mjs";
 import { ensureOwner, login, readSession } from "./src/auth.mjs";
+import { notifySystems } from "./src/discord.mjs";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 const publicDir = join(root, "public");
@@ -115,7 +116,9 @@ const server = createServer(async (req, res) => {
       return;
     }
     if (req.method === "POST" && url.pathname === "/api/receipt") {
-      send(res, 200, JSON.stringify(await runReceipt()), types[".json"]);
+      const receipt = await runReceipt();
+      send(res, 200, JSON.stringify(receipt), types[".json"]);
+      await notifySystems(root, "Effectum Systems Claim Receipt ran on the public MIT harness.");
       return;
     }
     if (req.method !== "GET") {

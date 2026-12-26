@@ -8,3 +8,4 @@ npm-debug.log*
 data/accounts.json
 data/session-secret
 data/LOCAL-LOGIN.txt
+data/discord-webhooks.json

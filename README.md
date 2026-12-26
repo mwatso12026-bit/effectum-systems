@@ -13,6 +13,8 @@ Public company desk for **effectum-systems**. This repository is the forward-fac
 
 Official marks live in `public/brand/`.
 
+Discord: https://discord.gg/ks885tT5Z
+
 ## Run the desk
 
 ```bash

@@ -3,7 +3,7 @@
     {
       "id": "effectum",
       "name": "Effectum",
-      "mark": "/brand/effectum.png",
+      "mark": "/brand/effectum.png?v=red",
       "role": "Public MIT harness",
       "href": "https://github.com/mwatso12026-bit/Effectum",
       "note": "Source you can read. This desk runs it."
@@ -11,7 +11,7 @@
     {
       "id": "effectum-pro",
       "name": "Effectum Pro",
-      "mark": "/brand/effectum-pro.png",
+      "mark": "/brand/effectum-pro.png?v=same",
       "role": "Local proof runtime",
       "href": "https://effectum-pro.com",
       "note": "Sold and run on the customer's machine. Source stays private."
@@ -19,7 +19,7 @@
     {
       "id": "ttm",
       "name": "Token Time Machine",
-      "mark": "/brand/ttm.png",
+      "mark": "/brand/ttm.png?v=nodes",
       "role": "Local disk brain",
       "href": "https://tokentimemachine.com",
       "note": "Team memory for coding agents. Source stays private."
